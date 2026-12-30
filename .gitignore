@@ -1,0 +1,7 @@
+# 临时缓存与日志
+.cache/
+.slidep/
+
+# 系统文件
+.DS_Store
+Thumbs.db

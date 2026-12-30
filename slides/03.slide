@@ -1,0 +1,56 @@
+<Slide style={{ background: '#F5F8FC', padding: 0 }}>
+  {/* 页眉 */}
+  <Box style={{ position: 'absolute', top: 60, left: 100, right: 100, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+    <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontSize: 14, color: '#5B6472' }}>01 · 为什么医院要信息化</Text>
+    <Text style={{ fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', fontSize: 14, color: '#5B6472' }}>02 / 05</Text>
+  </Box>
+  <Box style={{ position: 'absolute', top: 92, left: 100, right: 100, height: 1, background: '#C9DCF5' }} />
+
+  {/* 标题 */}
+  <Box style={{ position: 'absolute', top: 120, left: 100 }}>
+    <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontSize: 40, color: '#12377F', fontWeight: 'bold' }}>纸质病历，正在拖慢诊疗</Text>
+  </Box>
+
+  {/* 巨型数字锚点 */}
+  <Box style={{ position: 'absolute', top: 216, left: 100, flexDirection: 'row', alignItems: 'flex-end', gap: 16 }}>
+    <Text style={{ fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', fontSize: 120, color: '#175EEC', fontWeight: 'bold', lineHeight: 1 }}>30</Text>
+    <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontSize: 28, color: '#12377F', marginBottom: 12 }}>分钟</Text>
+  </Box>
+  <Box style={{ position: 'absolute', top: 360, left: 100, width: 520 }}>
+    <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontSize: 20, color: '#5B6472', lineHeight: 1.6 }}>
+      一位门诊医生写一份病历，平均要花近半小时。这些时间，本该用来问诊、看片子、和患者说话。
+    </Text>
+  </Box>
+
+  {/* 右侧卡片组 */}
+  <Box style={{ position: 'absolute', top: 216, right: 100, width: 460, flexDirection: 'column', gap: 20 }}>
+    <Box style={{ background: '#FFFFFF', borderRadius: 8, padding: 24, flexDirection: 'row', gap: 20, alignItems: 'flex-start' }}>
+      <Box style={{ width: 8, height: 56, background: '#175EEC', borderRadius: 4 }} />
+      <Box style={{ flex: 1 }}>
+        <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontSize: 22, color: '#12377F', fontWeight: 'bold' }}>手写难辨认</Text>
+        <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontSize: 16, color: '#5B6472', marginTop: 8, lineHeight: 1.5 }}>潦草字迹容易看错，跨科室协作时信息传递靠猜。</Text>
+      </Box>
+    </Box>
+    <Box style={{ background: '#FFFFFF', borderRadius: 8, padding: 24, flexDirection: 'row', gap: 20, alignItems: 'flex-start' }}>
+      <Box style={{ width: 8, height: 56, background: '#175EEC', borderRadius: 4 }} />
+      <Box style={{ flex: 1 }}>
+        <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontSize: 22, color: '#12377F', fontWeight: 'bold' }}>查资料靠翻柜</Text>
+        <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontSize: 16, color: '#5B6472', marginTop: 8, lineHeight: 1.5 }}>调取历史病历要跑病案室，来回折腾耽误治疗。</Text>
+      </Box>
+    </Box>
+    <Box style={{ background: '#FFFFFF', borderRadius: 8, padding: 24, flexDirection: 'row', gap: 20, alignItems: 'flex-start' }}>
+      <Box style={{ width: 8, height: 56, background: '#175EEC', borderRadius: 4 }} />
+      <Box style={{ flex: 1 }}>
+        <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontSize: 22, color: '#12377F', fontWeight: 'bold' }}>数据难统计</Text>
+        <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontSize: 16, color: '#5B6472', marginTop: 8, lineHeight: 1.5 }}>想做质量分析、科研统计，得靠人手工翻、手工录。</Text>
+      </Box>
+    </Box>
+  </Box>
+
+  {/* 结论条 */}
+  <Box style={{ position: 'absolute', bottom: 84, left: 100, right: 100, background: '#175EEC', borderRadius: 8, padding: 20 }}>
+    <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontSize: 20, color: '#FFFFFF' }}>
+      <span style={{ fontWeight: 'bold' }}>结论：</span>信息化的第一目标，是让医生少做重复劳动，把时间还给患者。
+    </Text>
+  </Box>
+</Slide>

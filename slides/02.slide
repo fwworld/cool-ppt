@@ -1,0 +1,38 @@
+<Slide style={{ background: '#0A1A33', padding: 0 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: 'linear-gradient(160deg, #0A1A33 0%, #0E2A5C 100%)' }} />
+  <Box style={{ position: 'absolute', top: 0, right: 0, width: 380, height: 380, borderRadius: 190, background: 'radial-gradient(circle, rgba(23,94,236,0.28) 0%, rgba(23,94,236,0) 70%)' }} />
+
+  {/* 标题 */}
+  <Box style={{ position: 'absolute', top: 64, left: 100 }}>
+    <Text style={{ fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', fontSize: 16, color: '#8FBDF5', letterSpacing: 4 }}>CONTENTS</Text>
+    <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontSize: 40, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>五页速览</Text>
+  </Box>
+
+  {/* 目录条目 */}
+  <Box style={{ position: 'absolute', top: 224, left: 100, width: 1080, flexDirection: 'column', gap: 16 }}>
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 32 }}>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', fontSize: 36, color: '#175EEC', fontWeight: 'bold' }}>01</Text>
+      <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontSize: 26, color: '#FFFFFF' }}>为什么医院要信息化</Text>
+    </Box>
+    <Box style={{ height: 1, background: 'rgba(143,189,245,0.25)' }} />
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 32 }}>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', fontSize: 36, color: '#175EEC', fontWeight: 'bold' }}>02</Text>
+      <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontSize: 26, color: '#FFFFFF' }}>信息化的三大支柱</Text>
+    </Box>
+    <Box style={{ height: 1, background: 'rgba(143,189,245,0.25)' }} />
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 32 }}>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', fontSize: 36, color: '#175EEC', fontWeight: 'bold' }}>03</Text>
+      <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontSize: 26, color: '#FFFFFF' }}>从手工到自动：数据流转</Text>
+    </Box>
+    <Box style={{ height: 1, background: 'rgba(143,189,245,0.25)' }} />
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 32 }}>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', fontSize: 36, color: '#175EEC', fontWeight: 'bold' }}>04</Text>
+      <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontSize: 26, color: '#FFFFFF' }}>AI 加入之后，病历质控提速</Text>
+    </Box>
+    <Box style={{ height: 1, background: 'rgba(143,189,245,0.25)' }} />
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 32 }}>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', fontSize: 36, color: '#175EEC', fontWeight: 'bold' }}>05</Text>
+      <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontSize: 26, color: '#FFFFFF' }}>下一步，我们怎么走</Text>
+    </Box>
+  </Box>
+</Slide>
